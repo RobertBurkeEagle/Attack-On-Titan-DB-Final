@@ -1,0 +1,2096 @@
+{
+ "skipped_counts": {
+  "locations": 1,
+  "organizations": 7,
+  "characters": 64,
+  "relationships": 19,
+  "titan_inheritances": 1,
+  "titans": 2,
+  "episode_appearances": 219,
+  "episodes": 16,
+  "chapter_appearances": 315,
+  "chapters": 5
+ },
+ "skipped": {
+  "locations": [
+   {
+    "record": "Locations",
+    "reason": "no Infobox location"
+   }
+  ],
+  "organizations": [
+   {
+    "record": "Djel Sannes",
+    "reason": "no Infobox organization (probably a character/event page)"
+   },
+   {
+    "record": "Dimo Reeves",
+    "reason": "no Infobox organization (probably a character/event page)"
+   },
+   {
+    "record": "Ralph",
+    "reason": "no Infobox organization (probably a character/event page)"
+   },
+   {
+    "record": "Coup d'état",
+    "reason": "no Infobox organization (probably a character/event page)"
+   },
+   {
+    "record": "Dan",
+    "reason": "no Infobox organization (probably a character/event page)"
+   },
+   {
+    "record": "Jim",
+    "reason": "no Infobox organization (probably a character/event page)"
+   },
+   {
+    "record": "Roger",
+    "reason": "no Infobox organization (probably a character/event page)"
+   }
+  ],
+  "characters": [
+   {
+    "record": "Armored Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Ackerman clan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Beast Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Arlert family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Blouse family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Baumeister family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Bernhart family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Cart Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Braun family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Bizarre Titan (AoT Game)",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Azumabito family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia/Survey Corps",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia/Military Police Brigade",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia/Civilians",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia/Garrison",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia/Marleyan military",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia/Training Corps",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Bizarre Titan (Attack on Titan 2 Game)",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Blouse stables",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia FINAL/Survey Corps",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia FINAL/Military Police Brigade",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia FINAL/Garrison",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia FINAL/Training Corps",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia FINAL/Marleyan military",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Attack on Titan Character Encyclopedia FINAL/Civilians",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Female Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Frieda Reiss",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Founding Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Eldia",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Colossus Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Fritz family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Galliard family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Eldia (Anime)",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Finger family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Hajime Isayama",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Kirstein family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Inocencio family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Iglehaut family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Kramer family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Jaw Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Grice family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Gobbler",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Leonhart family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "List of characters",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Paradis Island",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Nine Titans",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "List of Bizarre Titan (Attack on Titan 2 Game)",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Reiss family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Reiss Chapel",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Royal Government",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Smith family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Ral family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Reeves family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Springer family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Pikale family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Power of the Titans",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Titan (Attack on Avengers)",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Walls",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Wall Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Yeager family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "War Hammer Titan",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Tybur family",
+    "reason": "no Infobox character (not a character page)"
+   },
+   {
+    "record": "Titan (Volume 0)",
+    "reason": "no Infobox character (not a character page)"
+   }
+  ],
+  "relationships": [
+   {
+    "record": "Abel Reiss -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Cardina Baumeister -> Bruno Baumeister",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Dirk Reiss -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Florian Reiss -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Dina Fritz -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Fritz -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Karl Fritz -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Historia Reiss -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Maria Fritz -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Sharle Inocencio -> Kuklo",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Rod Reiss -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Rod and Uri's father -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Rod's wife -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Rose Fritz -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Sheena Fritz -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Zeke Yeager -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Uri Reiss -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Urklyn Reiss -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   },
+   {
+    "record": "Ymir Fritz -> Frieda Reiss",
+    "reason": "target is not an imported character"
+   }
+  ],
+  "titan_inheritances": [
+   {
+    "record": "Founding Titan: Frieda Reiss",
+    "reason": "inheritor is not an imported character"
+   }
+  ],
+  "titans": [
+   {
+    "record": "Power of the Titans",
+    "reason": "not one of the Nine Titans pages"
+   },
+   {
+    "record": "Nine Titans",
+    "reason": "not one of the Nine Titans pages"
+   }
+  ],
+  "episode_appearances": [
+   {
+    "record": "I Can Hear His Heartbeat: The Struggle for Trost, Part 4: Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Female Titan: The 57th Exterior Scouting Mission, Part 1: Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Forest of Giant Trees: The 57th Exterior Scouting Mission, Part 2: Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Erwin Smith: The 57th Exterior Scouting Mission, Part 4: Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Crushing Blow: The 57th Exterior Scouting Mission, Part 5: Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Crushing Blow: The 57th Exterior Scouting Mission, Part 5: Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Beast Titan (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Beast Titan (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Beast Titan (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "I'm Home (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Historia (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Close Combat: Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Close Combat: Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children (Episode): Peer",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children (Episode): Beirer",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Charge (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Charge (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Friends (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Friends (Episode): Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Friends (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Friends (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Bystander (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of the Battle to Retake the Wall (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of the Battle to Retake the Wall (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Descent (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Descent (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Descent (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Descent (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Descent (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Hero (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Hero (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Hero (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Hero (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Midnight Sun (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Attack Titan (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Attack Titan (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Attack Titan (Episode): Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Episode): War Hammer Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assassin's Bullet (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assassin's Bullet (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Brave Volunteers (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Brave Volunteers (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children of the Forest (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children of the Forest (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children of the Forest (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Above and Below (Episode): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Above and Below (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Above and Below (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Episode): War Hammer Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Memories of the Future (Episode): Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Memories of the Future (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Episode): Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of the End (Episode): Peer",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of the End (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "In the Depths of Despair (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "In the Depths of Despair (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): War Hammer Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "That Day: The Fall of Shiganshina, Part 2: Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Small Blade: The Struggle for Trost, Part 3: Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Small Blade: The Struggle for Trost, Part 3: Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Primal Desire: The Struggle for Trost, Part 9: Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Primal Desire: The Struggle for Trost, Part 9: Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Defeated: The 57th Exterior Scouting Mission, Part 6: Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Defeated: The 57th Exterior Scouting Mission, Part 6: Peer",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Defeated: The 57th Exterior Scouting Mission, Part 6: Jurgen",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Defeated: The 57th Exterior Scouting Mission, Part 6: Dieter",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Defeated: The 57th Exterior Scouting Mission, Part 6: Ivan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Night of the Closing Ceremony: Humanity's Comeback, Part 2: Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Night of the Closing Ceremony: Humanity's Comeback, Part 2: Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "To You, in 2000 Years: The Fall of Shiganshina, Part 1: Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Southwestward (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Soldier (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Soldier (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Warrior (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Warrior (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Warrior (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Hunters (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Hunters (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Hunters (Episode): Beirer",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Hunters (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Opening (Episode): Peer",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Opening (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Scream (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Scream (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Scream (Episode): Beirer",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Scream (Episode): Peer",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Scream (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Smoke Signal (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Smoke Signal (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Old Story: Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Trust (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Reply (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Reply (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Reply (Episode): Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sin (Episode): Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sin (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Outside the Walls of Orvud District (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Outside the Walls of Orvud District (Episode): Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Outside the Walls of Orvud District (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Ruler of the Walls (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Ruler of the Walls (Episode): Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Town Where Everything Began (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Town Where Everything Began (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Town Where Everything Began (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Town Where Everything Began (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Thunder Spears (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Thunder Spears (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Thunder Spears (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Thunder Spears (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Thunder Spears (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Episode): Flagon (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Episode): Isabel Magnolia (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Episode): Furlan Church (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Episode): Dieter",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Episode): Peer",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Basement (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "That Day (Episode 57): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Other Side of the Wall: Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Other Side of the Sea: Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Other Side of the Sea: Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Other Side of the Sea: Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Other Side of the Sea: Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Door of Hope (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Door of Hope (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Door of Hope (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Door of Hope (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Door of Hope (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Door of Hope (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The War Hammer Titan (Episode): War Hammer Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The War Hammer Titan (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Savagery (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sole Salvation (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Episode): War Hammer Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Two Brothers (Episode): Beast Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Two Brothers (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Two Brothers (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Two Brothers (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Two Brothers (Episode): Colossal Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Two Brothers (Episode): Frieda Reiss (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Thaw (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sunset (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Pride (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Traitor (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Traitor (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Traitor (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Retrospective (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Retrospective (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Retrospective (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Retrospective (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Dawn of Humanity (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Rumbling (Episode): Founding Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Rumbling (Episode): Jaw Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Rumbling (Episode): Armored Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Rumbling (Episode): War Hammer Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Rumbling (Episode): Cart Titan (Anime)",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "The Rumbling (Episode): Female Titan (Anime)",
+    "reason": "link is not an imported character"
+   }
+  ],
+  "episodes": [
+   {
+    "record": "Ilse's Notebook: Notes from a Scout Regiment Member",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "A Sudden Visitor: The Torturous Curse of Adolescence",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "Distress",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "A Choice with No Regrets: Part One",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "A Choice with No Regrets: Part Two",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "List of Attack on Titan episodes",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "List of Attack on Titan episodes/Season 2",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "List of Attack on Titan episodes/OVA",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "Lost in the cruel world (OVA)",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "List of Attack on Titan episodes/Season 3",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "List of Attack on Titan episodes/The Final Season",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "Since That Day",
+    "reason": "unparseable season/number ('1'/'13.5')"
+   },
+   {
+    "record": "Wall Sina, Goodbye: Part One",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "Wall Sina, Goodbye: Part Two",
+    "reason": "no Infobox episode (OVA/special/other)"
+   },
+   {
+    "record": "THE FINAL CHAPTERS Special 1",
+    "reason": "unparseable season/number ('4'/'SP1')"
+   },
+   {
+    "record": "THE FINAL CHAPTERS Special 2",
+    "reason": "unparseable season/number ('4'/'SP2')"
+   }
+  ],
+  "chapter_appearances": [
+   {
+    "record": "First Battle: Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Icon: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Icon: Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Bite: Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Erwin Smith (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Erwin Smith (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Erwin Smith (Chapter): Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Erwin Smith (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Choices and Consequences: Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Choices and Consequences: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Choices and Consequences: Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Crushing Blow: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Crushing Blow: Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Historia (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Charge (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Charge (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Assault (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Kenny the Ripper: Interior Squad soldier",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Chains: Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Chains: Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Chains: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Chains: Chubby Royal Government minister",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Chains: Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dreams and Curses: Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Friends (Chapter): Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Friends (Chapter): Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Dream I Once Had: High-ranking military official",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Dream I Once Had: Chubby Royal Government minister",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Dream I Once Had: High-ranking merchant",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Dream I Once Had: High-ranking man from the Wall Religion",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Dream I Once Had: Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Dream I Once Had: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Grin: Marlowe's superior",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Descent (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Descent (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Descent (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Hero (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Hero (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Hero (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Cleaver: Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Borderline: Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Borderline: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Declaration of War (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Brave Volunteers (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Brave Volunteers (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Brave Volunteers (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Sound Argument (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Guides (Chapter): Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Counterfeit: Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Counterfeit: Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Children of the Forest (Chapter): Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Ignorance: Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Ignorance: Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Above and Below (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Above and Below (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Above and Below (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Chapter): War Hammer Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Judgment (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Fleeting Moment: Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Fleeting Moment: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Fleeting Moment: Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Fleeting Moment: Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Fleeting Moment: Chubby Royal Government minister",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Chapter): Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Chapter): Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Chapter): Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "From You, 2,000 Years Ago (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Island Devils: Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "In the Depths of Despair (Chapter): Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "In the Depths of Despair (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "In the Depths of Despair (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "In the Depths of Despair (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Chapter): Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Chapter): Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Chapter): War Hammer Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Dedicate Your Heart (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Chapter): Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Chapter): Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "A Long Dream (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "That Day (Chapter 2): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "That Day (Chapter 2): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of the Disbanding Ceremony: Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Small Blade: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Roar: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Response: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Primitive Desire: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Primitive Desire: Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Still Can't See: Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Long-Distance Enemy Scouting Formation: Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Losers: Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Mercy: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Mercy: Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Soldiers Dance: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Soldiers Dance: Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Soldier (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Strike, Throw, Submit: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Strike, Throw, Submit: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Strike, Throw, Submit: Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Opening (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Someone: Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Someone: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Scream (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Scream (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Squad Levi: Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Smoke Signal (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Smoke Signal (Chapter): Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Location of the Counterattack: Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Location of the Counterattack: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Location of the Counterattack: High-ranking military official",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Location of the Counterattack: Chubby Royal Government minister",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Location of the Counterattack: High-ranking man from the Wall Religion",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Location of the Counterattack: High-ranking merchant",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Reply (Chapter): High-ranking military official",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Reply (Chapter): Chubby Royal Government minister",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Reply (Chapter): High-ranking man from the Wall Religion",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Reply (Chapter): High-ranking merchant",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Reply (Chapter): Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sin (Chapter): Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sin (Chapter): Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sin (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Outside the Walls of Orvud District (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Outside the Walls of Orvud District (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Ruler of the Walls (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Ruler of the Walls (Chapter): Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of the Battle to Retake the Wall (Chapter): Black-haired soldier",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of the Battle to Retake the Wall (Chapter): Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of the Battle to Retake the Wall (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of the Battle to Retake the Wall (Chapter): Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Mission Objectives: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Mission Objectives: Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Mission Objectives: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Mission Objectives: Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Mission Objectives: Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Perfect Game (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Promise: Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Promise: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Promise: Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Promise: Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Promise: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Meeting: Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Meeting: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Meeting: Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Marley's Soldiers: Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Marley's Soldiers: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Marley's Soldiers: Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Marley's Soldiers: Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Midnight Train (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Midnight Train (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Midnight Train (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Midnight Train (Chapter): Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Midnight Train (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Liar: Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Liar: Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Liar: Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Liar: Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Liar: Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Liar: Colossus Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Savagery (Chapter): Anka",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Savagery (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Support: Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Support: Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Support: Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Support: Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Support: Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Chapter): Beast Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sneak Attack (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Memories of the Future (Chapter): Attack Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Memories of the Future (Chapter): Frieda Reiss",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Memories of the Future (Chapter): Founding Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sunset (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Pride (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Night of The End (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Retrospective (Chapter): Female Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Retrospective (Chapter): Armored Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Retrospective (Chapter): Cart Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Retrospective (Chapter): Jaw Titan",
+    "reason": "link is not an imported character"
+   },
+   {
+    "record": "Sinners: Founding Titan",
+    "reason": "link is not an imported character"
+   }
+  ],
+  "chapters": [
+   {
+    "record": "Ilse's Notebook",
+    "reason": "unparseable volume/number ('5'/'s2')"
+   },
+   {
+    "record": "Captain Levi (Chapter)",
+    "reason": "unparseable volume/number ('3'/'s1')"
+   },
+   {
+    "record": "Episode One: The Original Sketches",
+    "reason": "unparseable volume/number (\"''[[Attack on Titan: Beginning]]''\"/'1')"
+   },
+   {
+    "record": "Episode Two: The Original Sketches",
+    "reason": "unparseable volume/number (\"''[[Attack on Titan: Beginning]]''\"/'2')"
+   },
+   {
+    "record": "Bad Boy",
+    "reason": "unparseable volume/number ('35'/'s3')"
+   }
+  ]
+ }
+}

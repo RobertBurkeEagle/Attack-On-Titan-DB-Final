@@ -1,0 +1,24 @@
+MySQL 8.0.46-0ubuntu0.24.04.5
+table                                rows
+----------------------------------------------
+chapters                                139
+character_chapter_appearances          2651
+character_episode_appearances          2258
+character_organizations                 303
+character_relationships                 462
+character_voice_actors                  329
+characters                              210
+episodes                                 87
+locations                                37
+nine_titans                               9
+organizations                            36
+ranks                                    26
+relationship_types                       41
+seasons                                   4
+species                                   5
+titan_inheritances                       22
+voice_actors                            303
+volumes                                  34
+----------------------------------------------
+TOTAL                                  6956
+tables: 18   tables with < 3 rows: none

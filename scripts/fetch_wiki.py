@@ -90,7 +90,9 @@ def fetch_wikitext(titles: list[str]) -> dict[str, dict]:
         batch = titles[i:i + 50]
         d = api({"action": "query", "prop": "revisions", "rvprop": "content|timestamp",
                  "rvslots": "main", "redirects": "1", "titles": "|".join(batch)})["response"]
-        redirects = {r["to"]: r["from"] for r in d["query"].get("redirects", [])}
+        redirects: dict[str, list[str]] = {}
+        for r in d["query"].get("redirects", []):
+            redirects.setdefault(r["to"], []).append(r["from"])
         for p in d["query"]["pages"]:
             if p.get("missing") or "revisions" not in p:
                 continue
@@ -99,7 +101,7 @@ def fetch_wikitext(titles: list[str]) -> dict[str, dict]:
                 "pageid": p["pageid"],
                 "wikitext": rev["slots"]["main"]["content"],
                 "revision_timestamp": rev["timestamp"],
-                "redirected_from": redirects.get(p["title"]),
+                "redirected_from": redirects.get(p["title"], []),
             }
         print(f"  fetched {min(i + 50, len(titles))}/{len(titles)}", file=sys.stderr)
     return out
