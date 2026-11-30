@@ -69,6 +69,12 @@ def schema_prompt() -> str:
             "seasons.number": vals("SELECT number FROM seasons ORDER BY number"),
             "relationship_types.name (sample)": vals("SELECT name FROM relationship_types ORDER BY name LIMIT 15"),
             "voice_actors.language": ["Japanese", "English"],
+            "titan_inheritances.is_current": "All rows are 0 in this DB (series ended). Never filter WHERE is_current=1 for titan questions unless the user explicitly asks who currently holds a titan.",
+            "example_multi_titan_SQL": ("SELECT c.name, COUNT(DISTINCT ti.titan_id) AS n, "
+                                        "GROUP_CONCAT(DISTINCT nt.name ORDER BY nt.name SEPARATOR ', ') AS titans "
+                                        "FROM titan_inheritances ti JOIN characters c ON c.id=ti.character_id "
+                                        "JOIN nine_titans nt ON nt.id=ti.titan_id "
+                                        "GROUP BY c.id, c.name HAVING n > 1 ORDER BY n DESC"),
         }
     lines.append("SAMPLE VALUES: " + json.dumps(samples, ensure_ascii=False))
     return "\n".join(lines)
@@ -79,7 +85,10 @@ Rules:
 - Output only the SQL inside a ```sql fenced block. No explanation.
 - Exactly one SELECT (CTEs/UNION allowed). Never write INSERT/UPDATE/DELETE/DDL.
 - Use only tables, columns and views in the schema below. Prefer readable columns (names, not ids).
-- Use LIKE for fuzzy name matching. Add ORDER BY and a LIMIT of at most 200.
+- Use LIKE with % wildcards for fuzzy name matching (e.g. LIKE '%Levi%Ackerman%'). Add ORDER BY and a LIMIT of at most 200.
+- CRITICAL: Every titan_inheritances.is_current value is 0. Filtering WHERE is_current = 1 returns zero rows.
+  For who inherited / who held / who held more than one titan, aggregate ALL titan_inheritances rows (no is_current filter).
+  Only use is_current on character_organizations (membership), never on titan_inheritances unless the user says "current holder".
 - If the question cannot be answered from this schema, output: SELECT 'unanswerable' AS note;
 
 SCHEMA:
@@ -148,13 +157,22 @@ def run_select(sql: str) -> tuple[list[str], list[list]]:
     return cols, rows
 
 
+def _filters_titan_is_current(sql: str) -> bool:
+    """True when the SQL likely zeroes itself out via titan_inheritances.is_current = 1."""
+    s = re.sub(r"\s+", " ", sql.lower())
+    if "titan_inheritances" not in s and " ti." not in s and " ti " not in s:
+        return False
+    return bool(re.search(r"\bis_current\s*=\s*1\b", s) or re.search(r"\bis_current\s*=\s*true\b", s))
+
+
 def ask(question: str) -> dict:
     client = _client()
     model = model_name()
     msgs = [{"role": "user", "content": question}]
     sql = None
     last_err = None
-    for attempt in range(2):  # one repair attempt if the SQL fails
+    cols, rows = [], []
+    for attempt in range(2):  # one repair attempt if SQL fails or titan is_current self-zeros
         resp = client.messages.create(model=model, max_tokens=700,
                                       system=SQL_SYSTEM.format(schema=schema_prompt()), messages=msgs)
         raw = _text(resp)
@@ -162,6 +180,13 @@ def ask(question: str) -> dict:
             sql = validate_sql(extract_sql(raw))
             cols, rows = run_select(sql)
             last_err = None
+            if (not rows and attempt == 0 and _filters_titan_is_current(sql)
+                    and not (cols == ["note"] and rows and rows[0][0] == "unanswerable")):
+                msgs = msgs + [{"role": "assistant", "content": raw},
+                               {"role": "user", "content": (
+                                   "That SELECT returned 0 rows because titan_inheritances.is_current is 0 for every row. "
+                                   "Rewrite without any is_current filter and return a single SELECT.")}]
+                continue
             break
         except AskError:
             raise

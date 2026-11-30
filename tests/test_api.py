@@ -105,3 +105,54 @@ def test_sql_validation_for_llm():
                 "UPDATE characters SET name='x'", "SELECT * FROM characters INTO OUTFILE '/tmp/x'"]:
         with pytest.raises(llm.AskError):
             llm.validate_sql(bad)
+
+
+def test_titan_is_current_filter_detector():
+    """Empty-result repair must recognize self-zeroing titan is_current filters."""
+    from app import llm
+    bad = ("SELECT c.name, COUNT(DISTINCT ti.titan_id) AS n FROM titan_inheritances ti "
+           "JOIN characters c ON c.id=ti.character_id WHERE ti.is_current = 1 "
+           "GROUP BY c.id HAVING n > 1")
+    good = ("SELECT c.name, COUNT(DISTINCT ti.titan_id) AS n FROM titan_inheritances ti "
+            "JOIN characters c ON c.id=ti.character_id GROUP BY c.id HAVING n > 1")
+    assert llm._filters_titan_is_current(bad) is True
+    assert llm._filters_titan_is_current(good) is False
+    assert llm._filters_titan_is_current("SELECT name FROM characters WHERE is_current = 1") is False
+
+
+def test_ask_unanswerable_and_rate_limit(monkeypatch):
+    """Ask endpoint returns grounded empty answer; 11th call in a minute is 429. No real LLM."""
+    from app import llm
+    from app.routers import ask as ask_router
+
+    ask_router._hits.clear()
+
+    def fake_ask(question: str):
+        return {"question": question, "sql": "SELECT 'unanswerable' AS note LIMIT 200",
+                "columns": ["note"], "rows": [],
+                "answer": "The database doesn't contain that information.", "model": "test"}
+
+    monkeypatch.setattr(llm, "ask", fake_ask)
+    for i in range(10):
+        r = client.post("/api/ask", json={"question": f"unanswerable {i}"})
+        assert r.status_code == 200, r.text
+        assert "doesn't contain" in r.json()["answer"].lower()
+    r = client.post("/api/ask", json={"question": "one too many"})
+    assert r.status_code == 429
+    assert "Rate limit" in r.json()["detail"]
+    ask_router._hits.clear()
+
+
+def test_readonly_user_cannot_write():
+    """aot_ro (READONLY_DATABASE_URL) must be SELECT-only."""
+    from sqlalchemy import text
+    from app.db import get_readonly_engine
+
+    eng = get_readonly_engine()
+    with eng.connect() as c:
+        n = c.execute(text("SELECT COUNT(*) FROM characters")).scalar()
+        assert n >= 3
+        with pytest.raises(Exception) as ei:
+            c.execute(text("INSERT INTO ranks (name) VALUES ('ShouldFailRO')"))
+            c.commit()
+    assert "1142" in str(ei.value) or "denied" in str(ei.value).lower()
