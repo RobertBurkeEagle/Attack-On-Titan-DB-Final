@@ -49,7 +49,7 @@ def schema_prompt() -> str:
     eng = get_readonly_engine()
     insp = inspect(eng)
     lines = []
-    for t in sorted(insp.get_table_names()):
+    for t in sorted(x for x in insp.get_table_names() if x != "alembic_version"):
         cols = ", ".join(f"{c['name']} {str(c['type']).split('(')[0]}" for c in insp.get_columns(t))
         fks = "; ".join(f"{','.join(fk['constrained_columns'])} -> {fk['referred_table']}.{','.join(fk['referred_columns'])}"
                         for fk in insp.get_foreign_keys(t))
