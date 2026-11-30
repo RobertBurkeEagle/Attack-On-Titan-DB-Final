@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2
+alembic
+pymysql
+cryptography
+mwparserfromhell
+requests
+pytest
+httpx
+anthropic
+sqlglot
+slowapi
+python-pptx
+pydantic
+python-dotenv
+python-multipart
