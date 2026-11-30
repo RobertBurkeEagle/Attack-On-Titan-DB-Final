@@ -81,7 +81,7 @@ class Character(Base):
         Index("idx_characters_birthplace", "birthplace_location_id"),
     )
     id: Mapped[int] = mapped_column(primary_key=True)
-    name: Mapped[str] = mapped_column(String(150), unique=True)
+    name: Mapped[str] = mapped_column(String(150))  # searched via idx_characters_name; identity is the UNIQUE slug
     slug: Mapped[str] = mapped_column(String(160), unique=True)
     gender: Mapped[str | None] = mapped_column(Enum("Male", "Female", name="gender_enum"))
     status: Mapped[str] = mapped_column(Enum("Alive", "Deceased", "Unknown", name="status_enum"), default="Unknown")

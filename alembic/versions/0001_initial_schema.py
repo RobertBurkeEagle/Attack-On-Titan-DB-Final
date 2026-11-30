@@ -2,7 +2,7 @@
 
 Revision ID: 0001
 Revises: 
-Create Date: 2026-11-30 16:09:14.057633
+Create Date: 2026-11-30 16:19:33.864534
 
 """
 from typing import Sequence, Union
@@ -126,7 +126,6 @@ def upgrade() -> None:
     sa.ForeignKeyConstraint(['birthplace_location_id'], ['locations.id'], name=op.f('fk_characters_birthplace_location_id_locations'), ondelete='SET NULL'),
     sa.ForeignKeyConstraint(['species_id'], ['species.id'], name=op.f('fk_characters_species_id_species'), ondelete='SET NULL'),
     sa.PrimaryKeyConstraint('id', name=op.f('pk_characters')),
-    sa.UniqueConstraint('name', name=op.f('uq_characters_name')),
     sa.UniqueConstraint('slug', name=op.f('uq_characters_slug'))
     )
     op.create_index('idx_characters_birthplace', 'characters', ['birthplace_location_id'], unique=False)
