@@ -1,0 +1,18 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: aot-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: aot_wiki
+      MYSQL_USER: aot
+      MYSQL_PASSWORD: aotpass
+    ports:
+      - "3306:3306"
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_0900_ai_ci", "--log-bin-trust-function-creators=1"]
+    volumes:
+      - aot-data:/var/lib/mysql
+      - ./scripts/sql/create_readonly_user.sql:/docker-entrypoint-initdb.d/10_readonly.sql:ro
+volumes:
+  aot-data:
