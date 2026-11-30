@@ -1,7 +1,7 @@
 # Archive of the Walls: Attack on Titan Wiki Database
 
 CMSC 4323 Database Systems final project (Oklahoma Christian University).
-Group: Rob, [MEMBER_2_NAME], [MEMBER_3_NAME].
+Group: Robert Burke, Katie Bosley, Lance Hutter.
 
 A normalized (3NF) MySQL database of the [Attack on Titan Wiki](https://attackontitan.fandom.com), built with SQLAlchemy 2 + Alembic,
 exposed by a FastAPI API, a vanilla-JS GUI with full CRUD, and an LLM "Ask the Wiki" panel that answers questions from the database.

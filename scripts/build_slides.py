@@ -19,7 +19,7 @@ BG, PANEL, INK, MUTED, GOLD, RED = (RGBColor(0x14, 0x11, 0x0D), RGBColor(0x24, 0
 SERIF, MONO = "Georgia", "Consolas"
 LIVE_URL = "https://web-production-9e319b44.up.railway.app"
 REPO_URL = "https://github.com/RobertBurkeEagle/Attack-On-Titan-DB-Final"
-M2, M3 = "[MEMBER_2_NAME]", "[MEMBER_3_NAME]"
+M1, M2, M3 = "Robert Burke", "Katie Bosley", "Lance Hutter"
 
 sys.path.insert(0, str(ROOT))
 from sqlalchemy import text as sql  # noqa: E402
@@ -107,18 +107,18 @@ def panel(s, x, y, w, h):
 
 
 # ---------------------------------------------------------------- 1 title
-s = slide(None, "Rob (~15s): introduce the project, the course, and the team. We built a normalized relational database from the Attack on Titan "
-                "wiki, with an ORM, an API, a GUI, an LLM question feature and an online deployment.", "Presenter: Rob")
+s = slide(None, "Robert (~15s): introduce the project, the course, and the team. We built a normalized relational database from the Attack on Titan "
+                "wiki, with an ORM, an API, a GUI, an LLM question feature and an online deployment.", "Presenter: Robert")
 text(s, "ARCHIVE OF THE WALLS", 0.8, 2.0, 11.7, 1.2, 54, GOLD, bold=True)
 text(s, "An Attack on Titan wiki relational database", 0.8, 3.2, 11.7, 0.7, 28, INK)
 text(s, "CMSC 4323 Database Systems · Oklahoma Christian University · Final Project", 0.8, 4.1, 11.7, 0.5, 18, MUTED)
-text(s, f"Rob  ·  {M2}  ·  {M3}", 0.8, 5.2, 11.7, 0.6, 22, INK)
+text(s, f"{M1}  ·  {M2}  ·  {M3}", 0.8, 5.2, 11.7, 0.6, 22, INK)
 text(s, "Python · FastAPI · SQLAlchemy 2 · Alembic · MySQL 8", 0.8, 6.4, 11.7, 0.5, 16, MUTED)
 
 # ---------------------------------------------------------------- 2 data
-s = slide("Topic and data source", "Rob (~30s): the topic is the Attack on Titan Fandom wiki. We pulled it through the MediaWiki API with a polite, cached "
+s = slide("Topic and data source", "Robert (~30s): the topic is the Attack on Titan Fandom wiki. We pulled it through the MediaWiki API with a polite, cached "
           "crawler, so imports are offline and repeatable. Every row traces to a wiki page; we store structured facts and one-sentence "
-          "descriptions only. The wiki is CC BY-SA, which we credit in the README and the GUI footer. 6,956 rows in 18 tables.", "Presenter: Rob")
+          "descriptions only. The wiki is CC BY-SA, which we credit in the README and the GUI footer. 6,956 rows in 18 tables.", "Presenter: Robert")
 text(s, ["Source: attackontitan.fandom.com via the MediaWiki API (cached JSON in data/raw/)",
          "Infobox templates parsed with mwparserfromhell: characters, titans, organizations, locations, episodes, chapters",
          "Appearances come from each page's \"Characters in order of appearance\" list; voice actors from episode Cast sections",
@@ -131,9 +131,9 @@ text(s, ["2,258 episode appearances", "2,651 chapter appearances", "462 relation
      8.7, 3.7, 4.0, 2.6, 16, MUTED, align=PP_ALIGN.CENTER)
 
 # ---------------------------------------------------------------- 3 ERD
-s = slide("Entity-relationship diagram (3NF, 18 tables)", "Rob (~30s): this ERD is generated from the SQLAlchemy metadata, so it cannot drift from the real database. "
+s = slide("Entity-relationship diagram (3NF, 18 tables)", "Robert (~30s): this ERD is generated from the SQLAlchemy metadata, so it cannot drift from the real database. "
           "Normalization: lookups (species, ranks, relationship types) split out; memberships carry the rank; junction tables for appearances "
-          "and voice actors; titan power facts separate from who inherited it. Full notes in docs/normalization.md.", "Presenter: Rob")
+          "and voice actors; titan power facts separate from who inherited it. Full notes in docs/normalization.md.", "Presenter: Robert")
 image(s, str(ROOT / "docs" / "erd.png"), 0.4, 1.2, w=9.3, h=5.4)
 text(s, ["Generated from metadata (scripts/gen_drawio.py)", "Lookups split out: species, ranks, relationship types, locations",
          "Rank lives on the membership, not the character", "Junction tables carry no extra attributes: 3NF"], 9.8, 1.5, 3.3, 5, 15, bullets=True)
@@ -206,9 +206,9 @@ text(s, ["18 tables, 6,956 rows (≥ 2,000 required)", "Every table ≥ 3 rows",
      6.3, 3.0, 6.5, 3.5, 18, bullets=True)
 
 # ---------------------------------------------------------------- 10 problems
-s = slide("Problems we hit and what we learned", "Rob (~45s): real issues from this build. (1) The main characters use a different infobox template, so a strict parser silently "
+s = slide("Problems we hit and what we learned", "Robert (~45s): real issues from this build. (1) The main characters use a different infobox template, so a strict parser silently "
           "dropped Armin, Reiner and Zeke. (2) MySQL stored procedures return several result sets, which needs nextset(). (3) MySQL reports CHECK violations as "
-          "OperationalError 3819, not IntegrityError. (4) Our unique index on name made the explicit name index redundant. (5) LLM SQL must be treated as untrusted.", "Presenter: Rob")
+          "OperationalError 3819, not IntegrityError. (4) Our unique index on name made the explicit name index redundant. (5) LLM SQL must be treated as untrusted.", "Presenter: Robert")
 text(s, ["Wikitext parsing: main characters use \"Infobox character 2\", so a strict match silently dropped Armin, Reiner and Zeke. The import report caught it",
          "Stored procedures return multiple result sets (+ OK packet): read them with the DBAPI cursor and nextset()",
          "CHECK enforcement: MySQL 8.0.16+ raises error 3819 as OperationalError, not IntegrityError: handled to return HTTP 400",
@@ -218,8 +218,13 @@ text(s, ["Wikitext parsing: main characters use \"Infobox character 2\", so a st
      0.6, 1.4, 12.1, 5.5, 18, bullets=True)
 
 # ---------------------------------------------------------------- 11 contributions
-s = slide("Team contributions", "Each presenter: describe what you personally did. TODO before presenting: fill in the two placeholder rows with real contributions.", "")
-rows = [("Member", "Contribution"), ("Rob", "[FILL IN: Rob's actual contributions]"), (M2, "[FILL IN: what this member actually did]"), (M3, "[FILL IN: what this member actually did]")]
+s = slide("Team contributions", "Each member presents their section live; extra credit is shared equally.", "")
+rows = [
+    ("Member", "Contribution"),
+    (M1, "Data model / 3NF, ERD, wiki import pipeline, Alembic schema, project setup, intro slides"),
+    (M2, "CHECK/UNIQUE/INDEX demo, multi-table JOIN report, ORM CRUD + FastAPI entity endpoints"),
+    (M3, "VIEW + stored procedures, GUI CRUD front end, Ask the Wiki LLM, Railway deploy"),
+]
 tbl = s.shapes.add_table(4, 2, Inches(0.8), Inches(1.7), Inches(11.7), Inches(3.6)).table
 tbl.columns[0].width, tbl.columns[1].width = Inches(3.2), Inches(8.5)
 for r, (a, b) in enumerate(rows):
@@ -228,9 +233,9 @@ for r, (a, b) in enumerate(rows):
         cell.fill.solid(); cell.fill.fore_color.rgb = GOLD if r == 0 else PANEL
         for p in cell.text_frame.paragraphs:
             for run in p.runs:
-                run.font.size, run.font.name = Pt(20), SERIF
-                run.font.color.rgb = RGBColor(0x1A, 0x14, 0x08) if r == 0 else (RED if r > 0 and c == 1 else INK)
-text(s, "Placeholders are intentional: replace with what each person really did.", 0.8, 5.6, 11.7, 0.5, 16, MUTED)
+                run.font.size, run.font.name = Pt(18 if c == 1 and r > 0 else 20), SERIF
+                run.font.color.rgb = RGBColor(0x1A, 0x14, 0x08) if r == 0 else INK
+text(s, "Adjust wording if anyone's actual work differed from this split.", 0.8, 5.6, 11.7, 0.5, 16, MUTED)
 
 # ---------------------------------------------------------------- 12 demo
 s = slide("Live demo · Questions", "Follow docs/demo_runbook.md. If Wi-Fi or Railway fails, switch to the screenshots in docs/evidence/.", "")

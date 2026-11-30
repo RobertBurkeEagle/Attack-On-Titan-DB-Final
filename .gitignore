@@ -11,3 +11,6 @@ mysql-data/
 
 .railway_ro_pw.tmp
 .railway*
+
+.tools/
+
