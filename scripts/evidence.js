@@ -15,9 +15,16 @@ const txt = process.env.TXT_DIR || '/tmp/claude-0/txt';
   await p.click('[data-edit="0"]'); await p.selectOption('[name=status]', 'Deceased'); await shot('gui_edit_modal');
   await p.click('.form-actions .primary'); await p.waitForTimeout(800); await shot('gui_edit_result', 'tbody tr');
   p.once('dialog', d => d.accept()); await p.click('[data-del="0"]'); await p.waitForTimeout(900); await shot('gui_delete_result');
-  for (const [hash, name] of [['roster','roster_join'],['profiles','profiles_view'],['lineage','titan_lineage_proc'],['memberships','gui_memberships'],['episodes','gui_episodes'],['ask','gui_ask_the_wiki']]) {
+  for (const [hash, name] of [['roster','roster_join'],['profiles','profiles_view'],['lineage','titan_lineage_proc'],['memberships','gui_memberships'],['episodes','gui_episodes']]) {
     await p.goto(base + '/#' + hash); await p.reload(); await p.waitForTimeout(1200); await shot(name);
   }
+  // Ask the Wiki: click the Attack Titan demo chip and wait for a grounded answer + SQL
+  await p.goto(base + '/#ask'); await p.reload(); await p.waitForSelector('.chip', { timeout: 10000 });
+  await p.click('.chip'); // first demo question: Attack Titan lineage
+  await p.waitForSelector('#ask-out .answer', { timeout: 90000 });
+  await p.waitForSelector('#ask-out details pre', { timeout: 5000 });
+  await p.waitForTimeout(500);
+  await shot('gui_ask_the_wiki');
   await p.goto(base + '/docs'); await p.waitForSelector('.opblock'); await shot('swagger_docs');
   await p.goto(base + '/api/stats'); await shot('row_counts_api');
   // text results rendered as images
