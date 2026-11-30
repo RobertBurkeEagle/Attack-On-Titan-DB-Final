@@ -6,7 +6,7 @@ Group: Rob, [MEMBER_2_NAME], [MEMBER_3_NAME].
 A normalized (3NF) MySQL database of the [Attack on Titan Wiki](https://attackontitan.fandom.com), built with SQLAlchemy 2 + Alembic,
 exposed by a FastAPI API, a vanilla-JS GUI with full CRUD, and an LLM "Ask the Wiki" panel that answers questions from the database.
 
-- **Live site:** _[add Railway URL after deploy; see docs/deploy_railway.md]_
+- **Live site:** https://web-production-9e319b44.up.railway.app
 - **Repo:** https://github.com/RobertBurkeEagle/Attack-On-Titan-DB-Final
 - **Data:** 18 tables, **6,956 rows**, every table ≥ 3 rows ([docs/evidence/row_counts.txt](docs/evidence/row_counts.txt))
 

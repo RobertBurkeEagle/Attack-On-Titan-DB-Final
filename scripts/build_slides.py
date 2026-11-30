@@ -17,7 +17,7 @@ EV = ROOT / "docs" / "evidence"
 BG, PANEL, INK, MUTED, GOLD, RED = (RGBColor(0x14, 0x11, 0x0D), RGBColor(0x24, 0x1E, 0x15), RGBColor(0xF0, 0xE6, 0xCE),
                                     RGBColor(0xB5, 0xA6, 0x86), RGBColor(0xD4, 0xAA, 0x4F), RGBColor(0xE0, 0x6C, 0x55))
 SERIF, MONO = "Georgia", "Consolas"
-LIVE_URL = "[LIVE URL: add after Railway deploy]"
+LIVE_URL = "https://web-production-9e319b44.up.railway.app"
 REPO_URL = "https://github.com/RobertBurkeEagle/Attack-On-Titan-DB-Final"
 M2, M3 = "[MEMBER_2_NAME]", "[MEMBER_3_NAME]"
 
