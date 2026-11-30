@@ -1,1 +1,28 @@
-<!doctype html><title>AoT DB</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archive of the Walls · AoT Wiki Database</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="seal">壁</span>
+    <div><h1>Archive of the Walls</h1><p>Attack on Titan wiki · relational database explorer</p></div>
+  </div>
+  <div class="header-links"><a href="/docs" target="_blank">API docs</a><span id="stats-pill" class="pill">…</span></div>
+</header>
+<nav id="tabs" role="tablist"></nav>
+<main id="view"></main>
+<div id="modal" class="modal hidden"><div class="modal-card"><h2 id="modal-title"></h2><form id="modal-form"></form></div></div>
+<div id="toasts" aria-live="polite"></div>
+<footer>
+  Data from the <a href="https://attackontitan.fandom.com" target="_blank" rel="noopener">Attack on Titan Wiki</a> on Fandom,
+  licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.
+  Student project for CMSC 4323 Database Systems, Oklahoma Christian University. Not affiliated with the franchise or its rights holders.
+</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
