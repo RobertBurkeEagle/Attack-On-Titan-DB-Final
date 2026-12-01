@@ -66,7 +66,7 @@ def list_characters(db: Session = Depends(get_db), limit: int = Query(25, ge=1, 
                     offset: int = Query(0, ge=0), q: str | None = None,
                     status: str | None = None, species_id: int | None = None):
     total, rows = crud.paginate(db, crud.characters_stmt(q, status, species_id), limit, offset)
-    items = [{**row_dict(c), "species_name": sp} for c, sp in rows]
+    items = [{**row_dict(c), "species_name": sp, "residence_names": rn} for c, sp, rn in rows]
     return page(total, limit, offset, items)
 
 

@@ -15,6 +15,8 @@ erDiagram
     characters ||--|{ character_relationships : "character_id"
     characters ||--|{ character_relationships : "related_character_id"
     relationship_types ||--|{ character_relationships : "relationship_type_id"
+    characters ||--|{ character_residences : "character_id"
+    locations ||--|{ character_residences : "location_id"
     characters ||--|{ character_voice_actors : "character_id"
     voice_actors ||--|{ character_voice_actors : "voice_actor_id"
     nine_titans ||--|{ titan_inheritances : "titan_id"
@@ -86,6 +88,8 @@ erDiagram
         varchar gender
         varchar status
         int height_cm
+        int weight_kg
+        int titan_kills
         int birth_month
         int birth_day
         int birthplace_location_id FK
@@ -103,12 +107,12 @@ erDiagram
         varchar wiki_url
     }
     character_chapter_appearances {
-        int character_id PK
-        int chapter_id PK
+        int character_id PK,FK
+        int chapter_id PK,FK
     }
     character_episode_appearances {
-        int character_id PK
-        int episode_id PK
+        int character_id PK,FK
+        int episode_id PK,FK
     }
     character_organizations {
         int id PK
@@ -124,9 +128,13 @@ erDiagram
         int related_character_id FK,UQ
         int relationship_type_id FK,UQ
     }
+    character_residences {
+        int character_id PK,FK
+        int location_id PK,FK
+    }
     character_voice_actors {
-        int character_id PK
-        int voice_actor_id PK
+        int character_id PK,FK
+        int voice_actor_id PK,FK
     }
     titan_inheritances {
         int id PK

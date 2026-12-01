@@ -132,6 +132,8 @@ const ENTITIES = {
     label: "Characters", path: "/api/characters", singular: "character",
     cols: [{ key: "name", label: "Name" }, { key: "species_name", label: "Species" }, { key: "gender", label: "Gender" },
       { label: "Status", render: statusTag }, { key: "height_cm", label: "Height (cm)" },
+{ key: "weight_kg", label: "Weight (kg)" }, { key: "titan_kills", label: "Titan kills (min.)" },
+{ key: "residence_names", label: "Residence" },
       { label: "Wiki", render: (r) => (r.wiki_url ? `<a href="${esc(r.wiki_url)}" target="_blank" rel="noopener">page</a>` : "") }],
     fields: [
       { name: "name", label: "Name", required: true },
@@ -139,6 +141,8 @@ const ENTITIES = {
       { name: "status", label: "Status", choices: STATUS },
       { name: "species_id", label: "Species", options: lookupFns.species },
       { name: "height_cm", label: "Height (cm) — DB CHECK: 50–10000", type: "number" },
+      { name: "weight_kg", label: "Weight (kg) — DB CHECK: > 0", type: "number" },
+      { name: "titan_kills", label: "Titan kills — DB CHECK: >= 0", type: "number" },
       { name: "birth_month", label: "Birth month (1-12)", type: "number" },
       { name: "birth_day", label: "Birth day (1-31)", type: "number" },
       { name: "short_description", label: "Short description", type: "textarea" },

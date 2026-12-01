@@ -25,6 +25,8 @@ class CharacterBase(BaseModel):
     gender: Optional[Literal["Male", "Female"]] = None
     status: Literal["Alive", "Deceased", "Unknown"] = "Unknown"
     height_cm: Optional[int] = None  # range enforced by the DB CHECK constraint (demo!)
+    weight_kg: Optional[int] = None
+    titan_kills: Optional[int] = None
     birth_month: Optional[int] = None
     birth_day: Optional[int] = None
     species_id: Optional[int] = None
@@ -43,6 +45,9 @@ class CharacterUpdate(BaseModel):
     gender: Optional[Literal["Male", "Female"]] = None
     status: Optional[Literal["Alive", "Deceased", "Unknown"]] = None
     height_cm: Optional[int] = None
+    weight_kg: Optional[int] = None
+    titan_kills: Optional[int] = None
+    birth_year: Optional[int] = None
     birth_month: Optional[int] = None
     birth_day: Optional[int] = None
     species_id: Optional[int] = None
