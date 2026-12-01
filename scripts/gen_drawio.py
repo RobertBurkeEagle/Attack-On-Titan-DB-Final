@@ -31,11 +31,10 @@ TABLE_DOMAIN = {
     "nine_titans": "titans", "titan_inheritances": "titans",
     "seasons": "media", "episodes": "media", "volumes": "media", "chapters": "media",
     "character_episode_appearances": "media", "character_chapter_appearances": "media",
-    "locations": "places",
-}
+    "locations": "places", "character_residences": "places",}
 POS = {  # table -> (x, y)
     "species": (680, 40), "locations": (300, 130), "characters": (680, 230),
-    "nine_titans": (1420, 60), "titan_inheritances": (1060, 130),
+    "character_residences": (300, 10),    "nine_titans": (1420, 60), "titan_inheritances": (1060, 130),
     "character_organizations": (1060, 330), "organizations": (1420, 330), "ranks": (1060, 540),
     "character_relationships": (300, 330), "relationship_types": (-40, 330),
     "character_voice_actors": (300, 520), "voice_actors": (-40, 520),
@@ -58,7 +57,7 @@ def table_rows(t):
             uq |= {c.name for c in cons.columns}
     rows = []
     for c in t.columns:
-        tag = "PK" if c.name in pk else ("FK" if c.name in fk else "  ")
+        tag = "PK,FK" if c.name in pk and c.name in fk else ("PK" if c.name in pk else ("FK" if c.name in fk else "  "))
         if c.name in uq and tag == "  ":
             tag = "UQ"
         elif c.name in uq:

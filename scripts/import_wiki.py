@@ -20,7 +20,7 @@ from seed_lookup import clean_rank, clean_species, relationship_type
 from app.db import SessionLocal
 from app.models import (
     Chapter, Character, CharacterChapterAppearance, CharacterEpisodeAppearance,
-    CharacterOrganization, CharacterRelationship, CharacterVoiceActor, Episode, Location,
+    CharacterOrganization, CharacterRelationship, CharacterResidence, CharacterVoiceActor, Episode, Location,
     NineTitan, Organization, Rank, RelationshipType, Season, Species, TitanInheritance,
     VoiceActor, Volume,
 )
@@ -133,10 +133,15 @@ class Importer:
             gender = wp.first_item(wp.param(box, "Gender"))
             status = wp.first_item(wp.param(box, "Status"))
             month, day = wp.parse_birthday(wp.param(box, "Birthday"))
+            weight = wp.parse_weight_kg(wp.param(box, "Weight"))
+            titan_kills = wp.parse_titan_kills(wp.param(box, "Titan kills"))
             height = wp.parse_height_cm(wp.param(box, "Height"))
             if height is not None and not 50 <= height <= 10000:
                 skip("characters.height", title, f"height {height} cm outside CHECK range")
                 height = None
+            if weight is not None and not 0 < weight <= 1000:
+                skip("characters.weight", title, f"weight {weight} kg outside CHECK range")
+                weight = None
             bp = wp.entity_lines(wp.param(box, "Birthplace"))
             desc = re.search(r"\{\{Meta description\|(.+?)\}\}", wt, re.S)
             ch = upsert(
@@ -144,7 +149,7 @@ class Importer:
                 slug=wp.slugify(title),
                 gender=gender if gender in ("Male", "Female") else None,
                 status=status if status in ("Alive", "Deceased", "Unknown") else "Unknown",
-                height_cm=height, birth_month=month, birth_day=day,
+                height_cm=height, weight_kg=weight, birth_month=month, birth_day=day,
                 species_id=sp.id if sp else None,
                 birthplace_location_id=self.location(bp[0][1]).id if bp else None,
                 wiki_url=wp.wiki_url(title),
@@ -152,8 +157,11 @@ class Importer:
             )
             self.chars[norm(title)] = ch
         self.db.flush()
-
-        # affiliations + ranks
+        residence_existing = {(r.character_id, r.location_id)
+                              for r in self.db.scalars(select(CharacterResidence))}  
+        # residences + affiliations + ranks
+        residence_existing = {(r.character_id, r.location_id)
+                              for r in self.db.scalars(select(CharacterResidence))}
         existing = {(m.character_id, m.organization_id, m.is_current)
                     for m in self.db.scalars(select(CharacterOrganization))}
         for title, p in self.char_pages.items():
@@ -161,6 +169,16 @@ class Importer:
                 continue
             ch = self.chars[norm(title)]
             box = wp.infobox(p["wikitext"], "infobox character")
+
+            for _, tgt, _ in wp.entity_lines(wp.param(box, "Residence")):
+                loc = self.location(tgt)
+                key = (ch.id, loc.id)
+                if key in residence_existing:
+                    continue
+                residence_existing.add(key)
+                self.db.add(CharacterResidence(character_id=ch.id, location_id=loc.id))
+
+            
             for aff_key, rank_key, current in (("Affiliation", "Rank", True), ("F. Affiliation", "F. Rank", False)):
                 entries = wp.entity_lines(wp.param(box, aff_key))
                 ranks = clean_rank(wp.param(box, rank_key))

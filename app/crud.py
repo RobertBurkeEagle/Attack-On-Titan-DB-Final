@@ -43,7 +43,13 @@ def delete(db: Session, obj: Base) -> None:
 
 # ---- list/search statements ---------------------------------------------------
 def characters_stmt(q: str | None, status: str | None, species_id: int | None):
-    s = (select(m.Character, m.Species.name.label("species_name"))
+    residences = (select(func.group_concat(m.Location.name))
+                  .select_from(m.CharacterResidence)
+                  .join(m.Location, m.Location.id == m.CharacterResidence.location_id)
+                  .where(m.CharacterResidence.character_id == m.Character.id)
+                  .correlate(m.Character)
+                  .scalar_subquery())
+    s = (select(m.Character, m.Species.name.label("species_name"), residences.label("residence_names"))
          .outerjoin(m.Species, m.Species.id == m.Character.species_id)
          .order_by(m.Character.name))
     if q:

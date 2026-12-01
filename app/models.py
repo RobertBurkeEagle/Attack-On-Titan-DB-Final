@@ -76,6 +76,8 @@ class Character(Base):
         CheckConstraint("height_cm IS NULL OR height_cm BETWEEN 50 AND 10000", name="height_range"),
         CheckConstraint("birth_month IS NULL OR birth_month BETWEEN 1 AND 12", name="birth_month_range"),
         CheckConstraint("birth_day IS NULL OR birth_day BETWEEN 1 AND 31", name="birth_day_range"),
+        CheckConstraint("titan_kills IS NULL OR titan_kills >= 0", name="titan_kills_range"),
+        CheckConstraint("weight_kg IS NULL OR weight_kg > 0", name="weight_range"),
         Index("idx_characters_name", "name"),
         Index("idx_characters_species", "species_id"),
         Index("idx_characters_birthplace", "birthplace_location_id"),
@@ -86,6 +88,8 @@ class Character(Base):
     gender: Mapped[str | None] = mapped_column(Enum("Male", "Female", name="gender_enum"))
     status: Mapped[str] = mapped_column(Enum("Alive", "Deceased", "Unknown", name="status_enum"), default="Unknown")
     height_cm: Mapped[int | None] = mapped_column(Integer)
+    weight_kg: Mapped[int | None] = mapped_column(Integer)
+    titan_kills: Mapped[int | None] = mapped_column(Integer)
     birth_month: Mapped[int | None] = mapped_column(Integer)
     birth_day: Mapped[int | None] = mapped_column(Integer)
     birthplace_location_id: Mapped[int | None] = mapped_column(ForeignKey("locations.id", ondelete="SET NULL"))
@@ -98,6 +102,16 @@ class Character(Base):
     memberships: Mapped[list["CharacterOrganization"]] = relationship(
         back_populates="character", cascade="all, delete-orphan", passive_deletes=True)
 
+class CharacterResidence(Base):
+    __tablename__ = "character_residences"
+    __table_args__ = (
+        Index("idx_cr_location_character", "location_id", "character_id"),)
+    character_id: Mapped[int] = mapped_column(
+        ForeignKey("characters.id", ondelete="CASCADE"),
+        primary_key=True)
+    location_id: Mapped[int] = mapped_column(
+        ForeignKey("locations.id", ondelete="CASCADE"),
+        primary_key=True )
 
 class Organization(Base):
     __tablename__ = "organizations"
