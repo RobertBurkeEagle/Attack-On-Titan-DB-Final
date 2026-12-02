@@ -1,138 +1,412 @@
-<mxfile host="app.diagrams.net"><diagram id="aot-erd" name="AoT Wiki ERD"><mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1300" math="0" shadow="0"><root>
-<mxCell id="0"/>
-<mxCell id="1" parent="0"/>
-<mxCell id="e2" value="parent_location_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_locations" target="t_locations"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e3" value="parent_org_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_organizations" target="t_organizations"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e4" value="volume_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_chapters" target="t_volumes"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e5" value="birthplace_location_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_characters" target="t_locations"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e6" value="species_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_characters" target="t_species"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e7" value="season_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_episodes" target="t_seasons"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e8" value="character_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_chapter_appearances" target="t_characters"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e9" value="chapter_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_chapter_appearances" target="t_chapters"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e10" value="character_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_episode_appearances" target="t_characters"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e11" value="episode_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_episode_appearances" target="t_episodes"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e12" value="character_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_organizations" target="t_characters"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e13" value="organization_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_organizations" target="t_organizations"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e14" value="rank_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_organizations" target="t_ranks"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e15" value="character_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_relationships" target="t_characters"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e16" value="related_character_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_relationships" target="t_characters"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e17" value="relationship_type_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_relationships" target="t_relationship_types"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e18" value="character_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_residences" target="t_characters"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e19" value="location_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_residences" target="t_locations"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e20" value="character_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_voice_actors" target="t_characters"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e21" value="voice_actor_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_character_voice_actors" target="t_voice_actors"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e22" value="titan_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_titan_inheritances" target="t_nine_titans"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e23" value="character_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" edge="1" parent="1" source="t_titan_inheritances" target="t_characters"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="t_locations" value="locations" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#5d3f7a;fontColor=#ffffff;swimlaneFillColor=#e8e0ee;strokeColor=#5d3f7a;rounded=1;" vertex="1" parent="1"><mxGeometry x="300" y="130" width="300" height="156" as="geometry"/></mxCell>
-<mxCell id="t_locations_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_locations"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_locations_c1" value="UQ name : varchar(150)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_locations"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_locations_c2" value=" location_type : varchar(40)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_locations"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_locations_c3" value=" status : varchar(40)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_locations"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_locations_c4" value="FK parent_location_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_locations"><mxGeometry y="110" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_locations_c5" value=" wiki_url : varchar(300)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_locations"><mxGeometry y="130" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_nine_titans" value="nine_titans" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#9b3a2c;fontColor=#ffffff;swimlaneFillColor=#f1dfdc;strokeColor=#9b3a2c;rounded=1;" vertex="1" parent="1"><mxGeometry x="1420" y="60" width="300" height="136" as="geometry"/></mxCell>
-<mxCell id="t_nine_titans_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_nine_titans"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_nine_titans_c1" value="UQ name : varchar(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_nine_titans"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_nine_titans_c2" value=" abilities : varchar(300)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_nine_titans"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_nine_titans_c3" value=" height_cm : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_nine_titans"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_nine_titans_c4" value=" wiki_url : varchar(300)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_nine_titans"><mxGeometry y="110" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_organizations" value="organizations" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#3f6b3a;fontColor=#ffffff;swimlaneFillColor=#e3ecdf;strokeColor=#3f6b3a;rounded=1;" vertex="1" parent="1"><mxGeometry x="1420" y="330" width="300" height="136" as="geometry"/></mxCell>
-<mxCell id="t_organizations_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_organizations"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_organizations_c1" value="UQ name : varchar(150)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_organizations"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_organizations_c2" value="FK parent_org_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_organizations"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_organizations_c3" value=" wiki_url : varchar(300)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_organizations"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_organizations_c4" value=" short_description : varchar(400)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_organizations"><mxGeometry y="110" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_ranks" value="ranks" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#3f6b3a;fontColor=#ffffff;swimlaneFillColor=#e3ecdf;strokeColor=#3f6b3a;rounded=1;" vertex="1" parent="1"><mxGeometry x="1060" y="540" width="300" height="76" as="geometry"/></mxCell>
-<mxCell id="t_ranks_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_ranks"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_ranks_c1" value="UQ name : varchar(120)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_ranks"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_relationship_types" value="relationship_types" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" vertex="1" parent="1"><mxGeometry x="-40" y="330" width="300" height="76" as="geometry"/></mxCell>
-<mxCell id="t_relationship_types_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_relationship_types"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_relationship_types_c1" value="UQ name : varchar(60)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_relationship_types"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_seasons" value="seasons" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" vertex="1" parent="1"><mxGeometry x="0" y="820" width="300" height="116" as="geometry"/></mxCell>
-<mxCell id="t_seasons_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_seasons"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_seasons_c1" value="UQ number : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_seasons"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_seasons_c2" value=" title : varchar(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_seasons"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_seasons_c3" value=" year : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_seasons"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_species" value="species" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" vertex="1" parent="1"><mxGeometry x="680" y="40" width="300" height="96" as="geometry"/></mxCell>
-<mxCell id="t_species_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_species"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_species_c1" value="UQ name : varchar(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_species"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_species_c2" value=" wiki_url : varchar(300)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_species"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_voice_actors" value="voice_actors" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" vertex="1" parent="1"><mxGeometry x="-40" y="520" width="300" height="96" as="geometry"/></mxCell>
-<mxCell id="t_voice_actors_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_voice_actors"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_voice_actors_c1" value="UQ name : varchar(120)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_voice_actors"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_voice_actors_c2" value="UQ language : varchar(8)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_voice_actors"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_volumes" value="volumes" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" vertex="1" parent="1"><mxGeometry x="1260" y="820" width="300" height="96" as="geometry"/></mxCell>
-<mxCell id="t_volumes_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_volumes"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_volumes_c1" value="UQ number : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_volumes"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_volumes_c2" value=" first_chapter_date : date" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_volumes"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_chapters" value="chapters" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" vertex="1" parent="1"><mxGeometry x="900" y="820" width="300" height="196" as="geometry"/></mxCell>
-<mxCell id="t_chapters_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_chapters"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_chapters_c1" value="FK volume_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_chapters"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_chapters_c2" value="UQ chapter_number : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_chapters"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_chapters_c3" value=" number_in_volume : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_chapters"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_chapters_c4" value=" title : varchar(200)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_chapters"><mxGeometry y="110" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_chapters_c5" value=" release_date : date" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_chapters"><mxGeometry y="130" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_chapters_c6" value=" wiki_url : varchar(300)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_chapters"><mxGeometry y="150" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_chapters_k0" value="CHECK chapter_number &gt; 0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" vertex="1" parent="t_chapters"><mxGeometry y="170" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters" value="characters" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" vertex="1" parent="1"><mxGeometry x="680" y="230" width="300" height="416" as="geometry"/></mxCell>
-<mxCell id="t_characters_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c1" value=" name : varchar(150)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c2" value="UQ slug : varchar(160)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c3" value=" gender : varchar(6)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c4" value=" status : varchar(8)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="110" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c5" value=" height_cm : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="130" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c6" value=" weight_kg : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="150" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c7" value=" titan_kills : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="170" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c8" value=" birth_month : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="190" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c9" value=" birth_day : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="210" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c10" value="FK birthplace_location_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="230" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c11" value="FK species_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="250" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c12" value=" wiki_url : varchar(300)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="270" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_c13" value=" short_description : varchar(400)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_characters"><mxGeometry y="290" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_k0" value="CHECK height_cm IS NULL OR height_cm BETWEEN 50 AND 10000" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" vertex="1" parent="t_characters"><mxGeometry y="310" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_k1" value="CHECK titan_kills IS NULL OR titan_kills &gt;= 0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" vertex="1" parent="t_characters"><mxGeometry y="330" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_k2" value="CHECK birth_month IS NULL OR birth_month BETWEEN 1 AND 12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" vertex="1" parent="t_characters"><mxGeometry y="350" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_k3" value="CHECK birth_day IS NULL OR birth_day BETWEEN 1 AND 31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" vertex="1" parent="t_characters"><mxGeometry y="370" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_characters_k4" value="CHECK weight_kg IS NULL OR weight_kg &gt; 0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" vertex="1" parent="t_characters"><mxGeometry y="390" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_episodes" value="episodes" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" vertex="1" parent="1"><mxGeometry x="340" y="820" width="300" height="196" as="geometry"/></mxCell>
-<mxCell id="t_episodes_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_episodes"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_episodes_c1" value="FK,UQ season_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_episodes"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_episodes_c2" value="UQ episode_number : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_episodes"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_episodes_c3" value="UQ overall_number : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_episodes"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_episodes_c4" value=" title : varchar(200)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_episodes"><mxGeometry y="110" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_episodes_c5" value=" air_date : date" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_episodes"><mxGeometry y="130" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_episodes_c6" value=" wiki_url : varchar(300)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_episodes"><mxGeometry y="150" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_episodes_k0" value="CHECK episode_number &gt; 0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" vertex="1" parent="t_episodes"><mxGeometry y="170" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_chapter_appearances" value="character_chapter_appearances" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" vertex="1" parent="1"><mxGeometry x="900" y="660" width="300" height="76" as="geometry"/></mxCell>
-<mxCell id="t_character_chapter_appearances_c0" value="PK,FK character_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_chapter_appearances"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_chapter_appearances_c1" value="PK,FK chapter_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_chapter_appearances"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_episode_appearances" value="character_episode_appearances" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" vertex="1" parent="1"><mxGeometry x="400" y="660" width="300" height="76" as="geometry"/></mxCell>
-<mxCell id="t_character_episode_appearances_c0" value="PK,FK character_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_episode_appearances"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_episode_appearances_c1" value="PK,FK episode_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_episode_appearances"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_organizations" value="character_organizations" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#3f6b3a;fontColor=#ffffff;swimlaneFillColor=#e3ecdf;strokeColor=#3f6b3a;rounded=1;" vertex="1" parent="1"><mxGeometry x="1060" y="330" width="300" height="156" as="geometry"/></mxCell>
-<mxCell id="t_character_organizations_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_organizations"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_organizations_c1" value="FK,UQ character_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_character_organizations"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_organizations_c2" value="FK,UQ organization_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_character_organizations"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_organizations_c3" value="FK rank_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_character_organizations"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_organizations_c4" value="UQ is_current : boolean" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_character_organizations"><mxGeometry y="110" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_organizations_c5" value=" notes : varchar(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_character_organizations"><mxGeometry y="130" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_relationships" value="character_relationships" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" vertex="1" parent="1"><mxGeometry x="300" y="330" width="300" height="136" as="geometry"/></mxCell>
-<mxCell id="t_character_relationships_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_relationships"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_relationships_c1" value="FK,UQ character_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_character_relationships"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_relationships_c2" value="FK,UQ related_character_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_character_relationships"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_relationships_c3" value="FK,UQ relationship_type_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_character_relationships"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_relationships_k0" value="CHECK character_id &lt;&gt; related_character_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" vertex="1" parent="t_character_relationships"><mxGeometry y="110" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_residences" value="character_residences" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#5d3f7a;fontColor=#ffffff;swimlaneFillColor=#e8e0ee;strokeColor=#5d3f7a;rounded=1;" vertex="1" parent="1"><mxGeometry x="300" y="10" width="300" height="76" as="geometry"/></mxCell>
-<mxCell id="t_character_residences_c0" value="PK,FK character_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_residences"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_residences_c1" value="PK,FK location_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_residences"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_voice_actors" value="character_voice_actors" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" vertex="1" parent="1"><mxGeometry x="300" y="520" width="300" height="76" as="geometry"/></mxCell>
-<mxCell id="t_character_voice_actors_c0" value="PK,FK character_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_voice_actors"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_character_voice_actors_c1" value="PK,FK voice_actor_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_character_voice_actors"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_titan_inheritances" value="titan_inheritances" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#9b3a2c;fontColor=#ffffff;swimlaneFillColor=#f1dfdc;strokeColor=#9b3a2c;rounded=1;" vertex="1" parent="1"><mxGeometry x="1060" y="130" width="300" height="156" as="geometry"/></mxCell>
-<mxCell id="t_titan_inheritances_c0" value="PK id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="t_titan_inheritances"><mxGeometry y="30" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_titan_inheritances_c1" value="FK,UQ titan_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_titan_inheritances"><mxGeometry y="50" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_titan_inheritances_c2" value="FK character_id : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_titan_inheritances"><mxGeometry y="70" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_titan_inheritances_c3" value="UQ inheritance_order : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_titan_inheritances"><mxGeometry y="90" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_titan_inheritances_c4" value=" is_current : boolean" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" vertex="1" parent="t_titan_inheritances"><mxGeometry y="110" width="300" height="20" as="geometry"/></mxCell>
-<mxCell id="t_titan_inheritances_k0" value="CHECK inheritance_order &gt; 0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" vertex="1" parent="t_titan_inheritances"><mxGeometry y="130" width="300" height="20" as="geometry"/></mxCell>
-</root></mxGraphModel></diagram></mxfile>
+<mxfile host="app.diagrams.net">
+  <diagram id="aot-erd" name="AoT Wiki ERD">
+    <mxGraphModel dx="3708" dy="1319" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e2" edge="1" parent="1" source="t_locations" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" target="t_locations" value="parent_location_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="t_organizations" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" target="t_organizations" value="parent_org_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="t_chapters" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_volumes" value="volume_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="t_characters" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" target="t_locations" value="birthplace_location_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="t_characters" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" target="t_species" value="species_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="t_episodes" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_seasons" value="season_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="t_character_chapter_appearances" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_characters" value="character_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="t_character_chapter_appearances" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_chapters" value="chapter_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="t_character_episode_appearances" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_characters" value="character_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="t_character_episode_appearances" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_episodes" value="episode_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="t_character_organizations" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_characters" value="character_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="t_character_organizations" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_organizations" value="organization_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="t_character_organizations" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;strokeColor=#666666;" target="t_ranks" value="rank_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="t_character_relationships" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_characters" value="character_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="t_character_relationships" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_characters" value="related_character_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="t_character_relationships" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_relationship_types" value="relationship_type_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="t_character_residences" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_characters" value="character_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="t_character_residences" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_locations" value="location_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="t_character_voice_actors" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_characters" value="character_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="t_character_voice_actors" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_voice_actors" value="voice_actor_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="t_titan_inheritances" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_nine_titans" value="titan_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="t_titan_inheritances" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERmandOne;endFill=0;startArrow=ERmany;startFill=0;strokeColor=#666666;" target="t_characters" value="character_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_locations" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#5d3f7a;fontColor=#ffffff;swimlaneFillColor=#e8e0ee;strokeColor=#5d3f7a;rounded=1;" value="locations" vertex="1">
+          <mxGeometry height="156" width="300" x="300" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_locations_c0" parent="t_locations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_locations_c1" parent="t_locations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ name : varchar(150)" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_locations_c2" parent="t_locations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" location_type : varchar(40)" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_locations_c3" parent="t_locations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" status : varchar(40)" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_locations_c4" parent="t_locations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK parent_location_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_locations_c5" parent="t_locations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" wiki_url : varchar(300)" vertex="1">
+          <mxGeometry height="20" width="300" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_nine_titans" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#9b3a2c;fontColor=#ffffff;swimlaneFillColor=#f1dfdc;strokeColor=#9b3a2c;rounded=1;" value="nine_titans" vertex="1">
+          <mxGeometry height="136" width="300" x="1420" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="t_nine_titans_c0" parent="t_nine_titans" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_nine_titans_c1" parent="t_nine_titans" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ name : varchar(100)" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_nine_titans_c2" parent="t_nine_titans" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" abilities : varchar(300)" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_nine_titans_c3" parent="t_nine_titans" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" height_cm : int" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_nine_titans_c4" parent="t_nine_titans" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" wiki_url : varchar(300)" vertex="1">
+          <mxGeometry height="20" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_organizations" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#3f6b3a;fontColor=#ffffff;swimlaneFillColor=#e3ecdf;strokeColor=#3f6b3a;rounded=1;" value="organizations" vertex="1">
+          <mxGeometry height="136" width="300" x="1420" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="t_organizations_c0" parent="t_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_organizations_c1" parent="t_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ name : varchar(150)" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_organizations_c2" parent="t_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK parent_org_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_organizations_c3" parent="t_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" wiki_url : varchar(300)" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_organizations_c4" parent="t_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" short_description : varchar(400)" vertex="1">
+          <mxGeometry height="20" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ranks" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#3f6b3a;fontColor=#ffffff;swimlaneFillColor=#e3ecdf;strokeColor=#3f6b3a;rounded=1;" value="ranks" vertex="1">
+          <mxGeometry height="76" width="300" x="1060" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ranks_c0" parent="t_ranks" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ranks_c1" parent="t_ranks" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ name : varchar(120)" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_relationship_types" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" value="relationship_types" vertex="1">
+          <mxGeometry height="76" width="300" x="-40" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="t_relationship_types_c0" parent="t_relationship_types" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_relationship_types_c1" parent="t_relationship_types" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ name : varchar(60)" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_seasons" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" value="seasons" vertex="1">
+          <mxGeometry height="116" width="300" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="t_seasons_c0" parent="t_seasons" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_seasons_c1" parent="t_seasons" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ number : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_seasons_c2" parent="t_seasons" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" title : varchar(100)" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_seasons_c3" parent="t_seasons" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" year : int" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_species" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" value="species" vertex="1">
+          <mxGeometry height="96" width="300" x="680" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="t_species_c0" parent="t_species" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_species_c1" parent="t_species" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ name : varchar(100)" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_species_c2" parent="t_species" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" wiki_url : varchar(300)" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_voice_actors" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" value="voice_actors" vertex="1">
+          <mxGeometry height="96" width="300" x="-40" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="t_voice_actors_c0" parent="t_voice_actors" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_voice_actors_c1" parent="t_voice_actors" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ name : varchar(120)" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_voice_actors_c2" parent="t_voice_actors" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ language : varchar(8)" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_volumes" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" value="volumes" vertex="1">
+          <mxGeometry height="96" width="300" x="1260" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="t_volumes_c0" parent="t_volumes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_volumes_c1" parent="t_volumes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ number : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_volumes_c2" parent="t_volumes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" first_chapter_date : date" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_chapters" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" value="chapters" vertex="1">
+          <mxGeometry height="196" width="300" x="900" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="t_chapters_c0" parent="t_chapters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_chapters_c1" parent="t_chapters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK volume_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_chapters_c2" parent="t_chapters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ chapter_number : int" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_chapters_c3" parent="t_chapters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" number_in_volume : int" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_chapters_c4" parent="t_chapters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" title : varchar(200)" vertex="1">
+          <mxGeometry height="20" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_chapters_c5" parent="t_chapters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" release_date : date" vertex="1">
+          <mxGeometry height="20" width="300" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_chapters_c6" parent="t_chapters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" wiki_url : varchar(300)" vertex="1">
+          <mxGeometry height="20" width="300" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_chapters_k0" parent="t_chapters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" value="CHECK chapter_number &gt; 0" vertex="1">
+          <mxGeometry height="20" width="300" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" value="characters" vertex="1">
+          <mxGeometry height="416" width="300" x="680" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c0" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c1" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" name : varchar(150)" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c2" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ slug : varchar(160)" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c3" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" gender : varchar(6)" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c4" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" status : varchar(8)" vertex="1">
+          <mxGeometry height="20" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c5" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" height_cm : int" vertex="1">
+          <mxGeometry height="20" width="300" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c6" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" weight_kg : int" vertex="1">
+          <mxGeometry height="20" width="300" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c7" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" titan_kills : int" vertex="1">
+          <mxGeometry height="20" width="300" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c8" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" birth_month : int" vertex="1">
+          <mxGeometry height="20" width="300" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c9" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" birth_day : int" vertex="1">
+          <mxGeometry height="20" width="300" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c10" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK birthplace_location_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c11" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK species_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c12" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" wiki_url : varchar(300)" vertex="1">
+          <mxGeometry height="20" width="300" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_c13" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" short_description : varchar(400)" vertex="1">
+          <mxGeometry height="20" width="300" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_k0" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" value="CHECK height_cm IS NULL OR height_cm BETWEEN 50 AND 10000" vertex="1">
+          <mxGeometry height="20" width="300" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_k1" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" value="CHECK titan_kills IS NULL OR titan_kills &gt;= 0" vertex="1">
+          <mxGeometry height="20" width="300" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_k2" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" value="CHECK birth_month IS NULL OR birth_month BETWEEN 1 AND 12" vertex="1">
+          <mxGeometry height="20" width="300" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_k3" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" value="CHECK birth_day IS NULL OR birth_day BETWEEN 1 AND 31" vertex="1">
+          <mxGeometry height="20" width="300" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="t_characters_k4" parent="t_characters" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" value="CHECK weight_kg IS NULL OR weight_kg &gt; 0" vertex="1">
+          <mxGeometry height="20" width="300" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="t_episodes" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" value="episodes" vertex="1">
+          <mxGeometry height="196" width="300" x="340" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="t_episodes_c0" parent="t_episodes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_episodes_c1" parent="t_episodes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK,UQ season_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_episodes_c2" parent="t_episodes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ episode_number : int" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_episodes_c3" parent="t_episodes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ overall_number : int" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_episodes_c4" parent="t_episodes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" title : varchar(200)" vertex="1">
+          <mxGeometry height="20" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_episodes_c5" parent="t_episodes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" air_date : date" vertex="1">
+          <mxGeometry height="20" width="300" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_episodes_c6" parent="t_episodes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" wiki_url : varchar(300)" vertex="1">
+          <mxGeometry height="20" width="300" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_episodes_k0" parent="t_episodes" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" value="CHECK episode_number &gt; 0" vertex="1">
+          <mxGeometry height="20" width="300" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_chapter_appearances" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" value="character_chapter_appearances" vertex="1">
+          <mxGeometry height="76" width="300" x="900" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_chapter_appearances_c0" parent="t_character_chapter_appearances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK,FK character_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_chapter_appearances_c1" parent="t_character_chapter_appearances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK,FK chapter_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_episode_appearances" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#2f5d8a;fontColor=#ffffff;swimlaneFillColor=#dfe7f0;strokeColor=#2f5d8a;rounded=1;" value="character_episode_appearances" vertex="1">
+          <mxGeometry height="76" width="300" x="400" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_episode_appearances_c0" parent="t_character_episode_appearances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK,FK character_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_episode_appearances_c1" parent="t_character_episode_appearances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK,FK episode_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_organizations" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#3f6b3a;fontColor=#ffffff;swimlaneFillColor=#e3ecdf;strokeColor=#3f6b3a;rounded=1;" value="character_organizations" vertex="1">
+          <mxGeometry height="156" width="300" x="1060" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_organizations_c0" parent="t_character_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_organizations_c1" parent="t_character_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK,UQ character_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_organizations_c2" parent="t_character_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK,UQ organization_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_organizations_c3" parent="t_character_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK rank_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_organizations_c4" parent="t_character_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ is_current : boolean" vertex="1">
+          <mxGeometry height="20" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_organizations_c5" parent="t_character_organizations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" notes : varchar(255)" vertex="1">
+          <mxGeometry height="20" width="300" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_relationships" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" value="character_relationships" vertex="1">
+          <mxGeometry height="136" width="300" x="300" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_relationships_c0" parent="t_character_relationships" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_relationships_c1" parent="t_character_relationships" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK,UQ character_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_relationships_c2" parent="t_character_relationships" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK,UQ related_character_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_relationships_c3" parent="t_character_relationships" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK,UQ relationship_type_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_relationships_k0" parent="t_character_relationships" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" value="CHECK character_id &lt;&gt; related_character_id" vertex="1">
+          <mxGeometry height="20" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_residences" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#5d3f7a;fontColor=#ffffff;swimlaneFillColor=#e8e0ee;strokeColor=#5d3f7a;rounded=1;" value="character_residences" vertex="1">
+          <mxGeometry height="76" width="300" x="300" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_residences_c0" parent="t_character_residences" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK,FK character_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_residences_c1" parent="t_character_residences" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK,FK location_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_voice_actors" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#8a6a1f;fontColor=#ffffff;swimlaneFillColor=#f5ecd5;strokeColor=#8a6a1f;rounded=1;" value="character_voice_actors" vertex="1">
+          <mxGeometry height="76" width="300" x="300" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_voice_actors_c0" parent="t_character_voice_actors" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK,FK character_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_character_voice_actors_c1" parent="t_character_voice_actors" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK,FK voice_actor_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_titan_inheritances" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#9b3a2c;fontColor=#ffffff;swimlaneFillColor=#f1dfdc;strokeColor=#9b3a2c;rounded=1;" value="titan_inheritances" vertex="1">
+          <mxGeometry height="156" width="300" x="1060" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t_titan_inheritances_c0" parent="t_titan_inheritances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;fontFamily=Courier New;" value="PK id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t_titan_inheritances_c1" parent="t_titan_inheritances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK,UQ titan_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t_titan_inheritances_c2" parent="t_titan_inheritances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="FK character_id : int" vertex="1">
+          <mxGeometry height="20" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="t_titan_inheritances_c3" parent="t_titan_inheritances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value="UQ inheritance_order : int" vertex="1">
+          <mxGeometry height="20" width="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t_titan_inheritances_c4" parent="t_titan_inheritances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontFamily=Courier New;" value=" is_current : boolean" vertex="1">
+          <mxGeometry height="20" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_titan_inheritances_k0" parent="t_titan_inheritances" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;overflow=hidden;fontSize=10;fontStyle=2;fontColor=#2f6b2f;" value="CHECK inheritance_order &gt; 0" vertex="1">
+          <mxGeometry height="20" width="300" y="130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
