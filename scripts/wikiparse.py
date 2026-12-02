@@ -165,6 +165,17 @@ def parse_height_cm(text: str) -> int | None:
     v = float(m.group(1)) * (100 if m.group(2) == "m" else 1)
     return int(round(v))
 
+def parse_weight_kg(text: str) -> int | None:
+    t = strip_markup(text).replace(",", "")
+    m = re.search(r"(\d+(?:\.\d+)?)\s*kg\b", t)
+    if not m:
+        return None
+    return int(round(float(m.group(1))))
+
+def parse_titan_kills(text: str) -> int | None:
+    t = strip_markup(text)
+    m = re.search(r"^Total:[ \t]*(?:At least[ \t]*)?(\d+)[ \t]*$", t, re.I | re.M)
+    return int(m.group(1)) if m else None
 
 MONTHS = {m: i for i, m in enumerate(
     ["january", "february", "march", "april", "may", "june", "july", "august",
